@@ -7,12 +7,14 @@
 <meta name="theme-color" content="#1b1a19">
 <title>Co se do knihy nevešlo</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4cf3a' d='M16 29S2 20 2 11a7 7 0 0 1 14-3 7 7 0 0 1 14 3c0 9-14 18-14 18z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styl.css?v=3">
+<link rel="preload" as="image" href="g/pismena.webp">
+<link rel="stylesheet" href="styl.css?v=10">
 </head>
 <body class="zavreno">
 
 <div id="obalka">
   <div class="desky">
+    <i class="roh a"></i><i class="roh b"></i><i class="roh c"></i><i class="roh d"></i>
     <h1 class="vystrizky" aria-label="Co se do knihy nevešlo"></h1>
     <p class="proKoho">Přídavek k fotoknize pro babičku a dědu</p>
     <button id="otevrit" class="tl">Otevřít</button>
@@ -25,10 +27,10 @@
     <h2>Knihu už znáte. Tohle v ní není.</h2>
     <p class="uvod">Papír umí hodně, ale nemluví, nezvoní a nedá se s ním jezdit na motorce. Proto jsme k fotoknize přidali ještě tohle.</p>
     <div class="cesty">
-      <a class="c1" href="#kino"><b>Kino</b>Dva vzkazy pro vás</a>
-      <a class="c2" href="#uvas"><b>Zvuky</b>Pokoj, který hraje</a>
-      <a class="c3" href="#dia"><b>Promítání</b>35 fotek, které v knize nejsou</a>
-      <a class="c4" href="#hry"><b>Herna</b>Motorka, disc golf a další</a>
+      <a class="c1" href="#kino"><img src="g/i_kamera.webp" alt="" width="420" height="420"><span><b>Kino</b>Dva vzkazy pro vás</span></a>
+      <a class="c2" href="#uvas"><img src="g/i_zvon.webp" alt="" width="420" height="420"><span><b>Zvuky</b>Pokoj, který hraje</span></a>
+      <a class="c3" href="#dia"><img src="g/i_projektor.webp" alt="" width="520" height="520"><span><b>Promítání</b>35 fotek, které v knize nejsou</span></a>
+      <a class="c4" href="#hry"><img src="g/i_motorka.webp" alt="" width="520" height="520"><span><b>Herna</b>Motorka, disc golf a další</span></a>
     </div>
   </div>
 </section>
@@ -41,13 +43,13 @@
       <button class="vstupenka" data-v="babicka"><small>Vstupenka</small>Pro babičku</button>
       <button class="vstupenka" data-v="deda"><small>Vstupenka</small>Pro dědu</button>
     </div>
-    <div class="jeviste" id="jeviste">
-      <video id="film" playsinline preload="none" controls></video>
-      <div class="opona l"></div><div class="opona p"></div>
-      <div class="sval"></div>
-      <p class="tabule" id="tabule">Začínáme, jakmile vyberete vstupenku</p>
-    </div>
   </div>
+  <div class="divadlo"><div class="jeviste" id="jeviste">
+    <video id="film" playsinline preload="none" controls></video>
+    <div class="opona l"></div><div class="opona p"></div>
+    <img class="ram" src="g/ram.webp" alt="" loading="lazy">
+    <p class="tabule" id="tabule">Začínáme, jakmile vyberete vstupenku</p>
+  </div></div>
 </section>
 
 <section id="uvas" class="kap vecer">
@@ -57,96 +59,10 @@
       <div class="listek" id="listek" aria-live="polite"><p>Klepejte na věci v pokoji i za oknem. Devět z nich vydává zvuk.</p></div>
       <p class="rada" id="nalez">Rozezněli jste 0 z 9</p>
     </div>
-    <div class="scena" id="scena"><svg viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Pokoj u babičky a dědy s výhledem z okna">
-<defs>
-<linearGradient id="nebe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16264f"/><stop offset=".55" stop-color="#4a4a86"/><stop offset=".85" stop-color="#d9826a"/><stop offset="1" stop-color="#f1b765"/></linearGradient>
-<pattern id="kostky" width="22" height="14" patternUnits="userSpaceOnUse"><rect width="22" height="14" fill="#4b4652"/><rect x="1" y="1" width="9" height="5" rx="2" fill="#6d6775"/><rect x="12" y="1" width="9" height="5" rx="2" fill="#625c6a"/><rect x="-5" y="8" width="10" height="5" rx="2" fill="#625c6a"/><rect x="7" y="8" width="9" height="5" rx="2" fill="#6d6775"/><rect x="17" y="8" width="10" height="5" rx="2" fill="#625c6a"/></pattern>
-<pattern id="ubrus" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-8)"><rect width="40" height="40" fill="#f6efe0"/><rect width="20" height="40" fill="#c8321f" opacity=".5"/><rect width="40" height="20" fill="#c8321f" opacity=".5"/></pattern>
-<pattern id="zaves" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#2c67b5"/><circle cx="5" cy="5" r="2.2" fill="#dbe8f8"/><circle cx="14" cy="14" r="2.2" fill="#dbe8f8"/></pattern>
-<clipPath id="okno"><rect x="34" y="22" width="332" height="346"/></clipPath>
-</defs>
-<rect width="400" height="600" fill="#6b3f35"/>
-<g stroke="#7a4a3e" stroke-width="6"><path d="M12 0V440M392 0V440"/></g>
-<g clip-path="url(#okno)">
-  <rect x="34" y="22" width="332" height="346" fill="url(#nebe)"/>
-  <g fill="#fff"><circle cx="70" cy="50" r="1.4"/><circle cx="118" cy="38" r="1"/><circle cx="160" cy="70" r="1.5"/><circle cx="222" cy="44" r="1.2"/><circle cx="340" cy="60" r="1.4"/><circle cx="256" cy="92" r="1"/><circle cx="186" cy="110" r="1.1"/></g>
-  <circle cx="190" cy="66" r="15" fill="#fbeec4"/><circle cx="197" cy="61" r="13" fill="#22315e"/>
-  <g id="rakety"></g>
-  <g class="hs" data-k="silvestr" tabindex="0" role="button" aria-label="Věž na kopci">
-    <path d="M170 292Q230 178 296 176Q342 178 380 250V310H170Z" fill="#2c3f3c"/>
-    <path d="M190 300Q250 214 310 204Q350 210 380 262V310H190Z" fill="#355049"/>
-    <rect x="280" y="116" width="34" height="78" fill="#d8c9ad"/><rect x="303" y="116" width="11" height="78" fill="#b7a688"/>
-    <rect x="274" y="108" width="46" height="13" fill="#6b4630"/><path d="M270 109L297 70L324 109Z" fill="#8f3527"/><path d="M297 70V58" stroke="#e9dcc0" stroke-width="2"/><path d="M297 58l12 4-12 4z" fill="#f4cf3a"/>
-    <rect x="290" y="138" width="7" height="12" rx="3" fill="#4a3427"/><rect x="290" y="164" width="7" height="12" rx="3" fill="#f4cf3a"/>
-    <circle class="puls" cx="297" cy="92" r="9"/>
-  </g>
-  <g><!-- domy -->
-    <path d="M150 312V252l24-20 24 20v60z" fill="#c78a52"/><path d="M146 254l28-25 28 25z" fill="#7a2f25"/>
-    <path d="M198 312V244h46v68z" fill="#8fa9a0"/><path d="M194 246l27-22 27 22z" fill="#5a2a24"/>
-    <path d="M244 312V256l26-22 26 22v56z" fill="#e0bd78"/><path d="M240 258l30-27 30 27z" fill="#8f3527"/>
-    <path d="M296 312V248h70v64z" fill="#b3685a"/><path d="M291 250l39-24 39 24z" fill="#4c2622"/>
-    <g fill="#ffe08a"><rect x="160" y="262" width="10" height="13"/><rect x="178" y="262" width="10" height="13"/><rect x="207" y="256" width="10" height="13"/><rect x="226" y="256" width="10" height="13"/><rect x="265" y="264" width="10" height="13"/><rect x="308" y="260" width="11" height="14"/></g>
-    <g fill="#3a2a35"><rect x="332" y="260" width="11" height="14"/><rect x="250" y="264" width="10" height="13"/><rect x="169" y="288" width="12" height="24"/><rect x="215" y="286" width="13" height="26"/><rect x="265" y="288" width="12" height="24"/><rect x="322" y="286" width="14" height="26"/></g>
-  </g>
-  <g class="hs" data-k="kostel" tabindex="0" role="button" aria-label="Kostel">
-    <path d="M92 312V236h60v76z" fill="#e8dcc6"/><path d="M88 238l32-26 36 26z" fill="#7a2f25"/>
-    <rect x="58" y="150" width="42" height="162" fill="#f2e8d4"/><rect x="87" y="150" width="13" height="162" fill="#d6c8ab"/>
-    <path d="M54 152Q60 128 72 122Q76 108 79 92Q82 108 86 122Q98 128 104 152Z" fill="#3f7a68"/><path d="M79 92V74M73 81H85" stroke="#f4cf3a" stroke-width="2.5"/>
-    <path d="M66 204v-28a13 13 0 0 1 26 0v28z" fill="#33263a"/>
-    <g class="zvon"><path d="M79 172v5" stroke="#f4cf3a" stroke-width="3"/><path d="M71 194q3-3 3-10a5 7 0 0 1 10 0q0 7 3 10z" fill="#e0a92e"/><circle cx="79" cy="196" r="2.6" fill="#8c5f12"/></g>
-    <circle cx="79" cy="224" r="10" fill="#fffaf0" stroke="#7a5a2c" stroke-width="2"/><path d="M79 224v-6M79 224l4 3" stroke="#222" stroke-width="1.6"/>
-    <path d="M71 312v-24a8 8 0 0 1 16 0v24z" fill="#6b4630"/><path d="M106 270a5 6 0 0 1 10 0v16h-10zM128 270a5 6 0 0 1 10 0v16h-10z" fill="#ffe08a"/>
-    <circle class="puls" cx="79" cy="186" r="9"/>
-  </g>
-  <rect x="34" y="312" width="332" height="58" fill="url(#kostky)"/><rect x="34" y="310" width="332" height="5" fill="#8b8494"/>
-  <g class="hs" data-k="motorka" tabindex="0" role="button" aria-label="Motorka">
-    <g class="jede2"><rect x="284" y="314" width="74" height="42" fill="transparent"/>
-    <circle cx="298" cy="342" r="10" fill="none" stroke="#17151a" stroke-width="5"/><circle cx="342" cy="342" r="10" fill="none" stroke="#17151a" stroke-width="5"/><circle cx="298" cy="342" r="3" fill="#cfd3d8"/><circle cx="342" cy="342" r="3" fill="#cfd3d8"/>
-    <path d="M298 342l14-12h16l14 12M328 330l-8 12h-12" stroke="#cfd3d8" stroke-width="3.5" fill="none"/><path d="M300 326q10-3 16 2h14l4-7 3 9-9 8h-17z" fill="#c8321f"/><path d="M296 325q8-6 18-1l-2 5h-14z" fill="#17151a"/><path d="M342 342l-9-22 -6-3" stroke="#cfd3d8" stroke-width="3.5" fill="none"/><circle cx="338" cy="325" r="3.6" fill="#ffe08a"/></g>
-    <circle class="puls" cx="320" cy="331" r="9"/>
-  </g>
-  <g class="hs" data-k="auta" tabindex="0" role="button" aria-label="Auto na dlažbě">
-    <g class="jede"><rect x="166" y="316" width="96" height="46" fill="transparent"/><path d="M168 349v-13q1-5 9-6l9-1 10-12q3-3 8-3h24q6 0 9 4l10 11 8 2q7 2 7 9v9z" fill="#f4cf3a"/><path d="M191 329l8-9q2-2 6-2h6v11zM215 318h12q4 0 6 3l7 8h-25z" fill="#2a3a5c"/><circle cx="188" cy="350" r="9" fill="#17151a"/><circle cx="242" cy="350" r="9" fill="#17151a"/><circle cx="188" cy="350" r="3.6" fill="#cfd3d8"/><circle cx="242" cy="350" r="3.6" fill="#cfd3d8"/><circle cx="259" cy="339" r="3.4" fill="#fff6cf"/></g>
-    <circle class="puls" cx="214" cy="336" r="9"/>
-  </g>
-</g>
-<g fill="none" stroke="#f6efe0" stroke-width="10"><rect x="31" y="19" width="338" height="352"/></g><path d="M200 22V368" stroke="#f6efe0" stroke-width="6" opacity=".95"/>
-<path d="M14 8H98Q92 130 50 216Q34 250 32 372H14Z" fill="url(#zaves)"/><path d="M386 8H318Q330 120 356 200Q368 250 368 372H386Z" fill="url(#zaves)"/>
-<rect x="6" y="4" width="388" height="8" rx="4" fill="#3a221c"/>
-<rect x="18" y="370" width="364" height="15" rx="3" fill="#f6efe0"/><rect x="18" y="381" width="364" height="5" fill="#cdbf9f"/>
-<path d="M0 452H400V600H0Z" fill="url(#ubrus)"/><path d="M0 452H400" stroke="#8f2517" stroke-width="3" opacity=".5"/>
-<g class="hs" data-k="toasty" tabindex="0" role="button" aria-label="Topinkovač">
-  <ellipse cx="80" cy="470" rx="52" ry="7" opacity=".22"/>
-  <g class="toast"><path d="M48 436v-24q-4-9 5-11h20q9 2 5 11v24z" fill="#e0a458"/><path d="M53 434v-23q-2-5 3-6h14q5 1 3 6v23z" fill="#f3cf8f"/><path d="M82 436v-24q-4-9 5-11h20q9 2 5 11v24z" fill="#e0a458"/><path d="M87 434v-23q-2-5 3-6h14q5 1 3 6v23z" fill="#f3cf8f"/></g>
-  <path d="M32 468v-32q0-13 13-13h70q13 0 13 13v32z" fill="#cfd6da"/><path d="M32 468v-8h96v8z" fill="#7d868c"/><rect x="42" y="425" width="76" height="5" rx="2" fill="#59626a"/><rect x="126" y="436" width="8" height="8" rx="2" fill="#2b2b2b"/><path d="M44 440h40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-  <circle class="puls" cx="80" cy="448" r="9"/>
-</g>
-<g class="hs" data-k="rajska" tabindex="0" role="button" aria-label="Hrnec s rajskou">
-  <ellipse cx="318" cy="472" rx="56" ry="7" opacity=".22"/>
-  <g class="para" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"><path d="M302 408q-7-8 0-16t0-16"/><path d="M322 406q-7-8 0-16t0-16"/><path d="M342 408q-7-8 0-16t0-16"/></g>
-  <path d="M272 424h92v34q0 13-14 13h-64q-14 0-14-13z" fill="#2c67b5"/><ellipse cx="318" cy="424" rx="46" ry="11" fill="#1f4f90"/><ellipse cx="318" cy="426" rx="39" ry="8" fill="#e0452b"/><circle cx="306" cy="425" r="2.5" fill="#6da544"/><circle cx="328" cy="427" r="2.5" fill="#6da544"/>
-  <path d="M272 436h-12M364 436h12" stroke="#17335c" stroke-width="7" stroke-linecap="round"/><g fill="#dbe8f8"><circle cx="292" cy="450" r="3"/><circle cx="318" cy="455" r="3"/><circle cx="344" cy="450" r="3"/></g>
-  <circle class="puls" cx="318" cy="444" r="9"/>
-</g>
-<g class="hs" data-k="deskovky" tabindex="0" role="button" aria-label="Desková hra">
-  <path d="M146 494L270 488L290 562L134 570Z" fill="#2f6b4f"/><path d="M153 500L265 494L282 556L143 563Z" fill="#f3e3b8"/>
-  <g fill="none" stroke="#2f6b4f" stroke-width="9" stroke-dasharray="1 14" stroke-linecap="round"><path d="M160 508L260 502L273 550L153 556Z"/></g>
-  <g><path d="M178 540q2-16 6-16t6 16z" fill="#c8321f"/><circle cx="184" cy="520" r="6" fill="#c8321f"/><path d="M200 532q2-16 6-16t6 16z" fill="#2c67b5"/><circle cx="206" cy="512" r="6" fill="#2c67b5"/></g>
-  <g class="kostka"><rect x="222" y="518" width="24" height="24" rx="5" fill="#fff" stroke="#cbbf9f"/><g fill="#1b1a19"><circle cx="228" cy="524" r="2.4"/><circle cx="240" cy="524" r="2.4"/><circle cx="234" cy="530" r="2.4"/><circle cx="228" cy="536" r="2.4"/><circle cx="240" cy="536" r="2.4"/></g></g>
-  <circle class="puls" cx="212" cy="532" r="9"/>
-</g>
-<g class="hs" data-k="obchod" tabindex="0" role="button" aria-label="Taška s nákupem">
-  <ellipse cx="66" cy="584" rx="48" ry="7" opacity=".22"/>
-  <g class="taska"><path d="M42 520l-10-34q8-10 15-2l12 36z" fill="#d79a4b"/><path d="M38 498l10-4M42 508l10-4" stroke="#a86c28" stroke-width="3"/><rect x="64" y="494" width="20" height="30" fill="#fff"/><path d="M64 494l10-9 10 9z" fill="#2c67b5"/><rect x="64" y="504" width="20" height="8" fill="#2c67b5"/><circle cx="96" cy="514" r="10" fill="#c8321f"/><path d="M96 505q1-6 6-7" stroke="#48702f" stroke-width="3" fill="none"/>
-  <path d="M24 518h84l-6 66H30z" fill="#b98a54"/><path d="M24 518h84l-1 9H25z" fill="#9d7241"/><path d="M50 534q0 22 16 22t16-22" fill="none" stroke="#6b4a26" stroke-width="4" stroke-linecap="round"/></g>
-  <circle class="puls" cx="66" cy="570" r="9"/>
-</g>
-<g class="hs" data-k="disc" tabindex="0" role="button" aria-label="Létající disk">
-  <ellipse cx="348" cy="560" rx="42" ry="8" opacity=".22"/>
-  <g class="disk"><ellipse cx="346" cy="546" rx="42" ry="17" fill="#d9641f"/><ellipse cx="346" cy="541" rx="42" ry="16" fill="#f58a34"/><ellipse cx="346" cy="540" rx="29" ry="10" fill="none" stroke="#ffd0a3" stroke-width="3"/><path d="M340 536l6-5 6 5-2 7h-8z" fill="#fff"/></g>
-  <circle class="puls" cx="346" cy="541" r="9"/>
-</g>
-</svg></div>
+    <div class="pokoj" id="pokoj" role="group" aria-label="Pokoj u babičky a dědy s výhledem z okna">
+      <img src="g/venku.webp" alt="" class="plna" loading="lazy">
+      <canvas id="okno" class="plna" aria-hidden="true"></canvas>
+    </div>
   </div>
 </section>
 
@@ -158,16 +74,13 @@
       <button data-m="r" aria-pressed="true">Řecko 2015</button>
       <button data-m="b" aria-pressed="false">Bulharsko 2018</button>
     </div>
-    <button class="platno" id="platno" aria-label="Zvětšit fotku"><img id="diaI" alt=""></button>
-    <p class="popis" id="diaT" aria-live="polite"></p>
-    <div class="kuzel" aria-hidden="true"></div>
-    <svg class="promitacka" viewBox="0 0 320 150" aria-hidden="true">
-      <rect x="40" y="70" width="240" height="66" rx="10" fill="#56505a"/><rect x="40" y="112" width="240" height="24" rx="8" fill="#3c3740"/>
-      <rect x="60" y="134" width="26" height="12" rx="3" fill="#24212a"/><rect x="234" y="134" width="26" height="12" rx="3" fill="#24212a"/>
-      <ellipse cx="160" cy="58" rx="112" ry="40" fill="#24212a"/><g id="zasobnik"></g><ellipse cx="160" cy="54" rx="46" ry="16" fill="#56505a"/><ellipse cx="160" cy="52" rx="13" ry="5" fill="#24212a"/>
-      <rect x="132" y="96" width="56" height="32" rx="6" fill="#17151a"/><ellipse cx="160" cy="112" rx="19" ry="13" fill="#ffe9a8"/><ellipse cx="160" cy="112" rx="10" ry="7" fill="#fff"/>
-      <circle cx="256" cy="98" r="6" fill="#c8321f"/>
-    </svg>
+    <div class="promitani">
+      <div class="tyc"></div>
+      <button class="platno" id="platno" aria-label="Zvětšit fotku"><img id="diaI" alt=""><i class="zrno"></i></button>
+      <p class="popis" id="diaT" aria-live="polite"></p>
+      <div class="kuzel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="promitacka" aria-hidden="true"><img src="g/telo.webp" alt="" loading="lazy"><div class="zas" id="zas"></div></div>
+    </div>
     <div class="ovladac"><button class="tl druhe" id="diaZ">Zpět</button><button class="tl" id="diaD">Další</button><button class="tl druhe" id="diaS" aria-pressed="false">Pustit samo</button></div>
     <p class="cislo" id="diaC"></p>
   </div>
@@ -191,7 +104,7 @@
   <div class="obsah stopy">
     <h2>Co je pod pískem?</h2>
     <div class="plaz" id="plaz">
-      <img src="foto/stopy.webp" alt="Stopy v písku, nad nimi písmena N H B D a přicházející vlna" width="1500" height="1125">
+      <img src="foto/stopy.webp" alt="Stopy v písku, nad nimi písmena N H B D a přicházející vlna" width="1500" height="1125" loading="lazy">
       <canvas id="pisekC" aria-hidden="true"></canvas>
     </div>
     <p class="rada" id="pisekRada" aria-live="polite">Stírejte písek prstem.</p>
@@ -204,13 +117,13 @@
     <h2>Herna</h2>
     <p class="uvod">Babička háže, děda jezdí. Zbytek je na vás.</p>
     <div class="hry">
-      <button data-h="motorka"><b>Děda na motorce</b>Sbírejte buchty, přeskakujte díry</button>
-      <button data-h="disc"><b>Disc golf s babičkou</b>Pět košů, co nejmíň hodů</button>
-      <button data-h="zvuky"><b>Co to bylo?</b>Poznejte věc podle zvuku</button>
-      <button data-h="puzzle"><b>Puzzle</b>9, 16 nebo 25 dílků</button>
-      <button data-h="pexeso"><b>Pexeso</b>Najděte šest dvojic</button>
-      <button data-h="osmi"><b>Osmisměrka</b>Pokaždé jiná, deset slov</button>
-      <button data-h="kviz"><b>Kvíz</b>Jak dobře znáte sami sebe?</button>
+      <button data-h="motorka"><img src="g/i_motorka.webp" alt="" loading="lazy"><span><b>Děda na motorce</b>Sbírejte buchty, přeskakujte díry</span></button>
+      <button data-h="disc"><img src="g/i_disc.webp" alt="" loading="lazy"><span><b>Disc golf s babičkou</b>Pět košů, co nejmíň hodů</span></button>
+      <button data-h="zvuky"><img src="g/i_zvon.webp" alt="" loading="lazy"><span><b>Co to bylo?</b>Poznejte věc podle zvuku</span></button>
+      <button data-h="puzzle"><img src="g/i_puzzle.webp" alt="" loading="lazy"><span><b>Puzzle</b>9, 16 nebo 25 dílků</span></button>
+      <button data-h="pexeso"><img src="g/i_pexeso.webp" alt="" loading="lazy"><span><b>Pexeso</b>Najděte šest dvojic</span></button>
+      <button data-h="osmi"><img src="g/i_osmi.webp" alt="" loading="lazy"><span><b>Osmisměrka</b>Pokaždé jiná, deset slov</span></button>
+      <button data-h="kviz"><img src="g/i_kviz.webp" alt="" loading="lazy"><span><b>Kvíz</b>Jak dobře znáte sami sebe?</span></button>
     </div>
   </div>
 </section>
@@ -225,6 +138,9 @@
 
 <section id="konec" class="kap ohen">
   <canvas id="ohen" aria-label="Noční obloha, klepnutím odpálíte ohňostroj"></canvas>
+  <img src="g/noc.webp" alt="Zasněžené městečko v noci s rozsvíceným stromečkem" class="mesto" id="mesto" loading="lazy">
+  <canvas id="zar" class="mesto" aria-hidden="true" width="1200" height="525"></canvas>
+  <div class="snih" aria-hidden="true"></div>
   <div class="obsah stred">
     <h2>Děkujeme, že vás máme</h2>
     <p class="uvod">A teď ještě jeden Silvestr. Klepněte na oblohu.</p>
@@ -257,6 +173,6 @@
 </dialog>
 
 <canvas id="fx" aria-hidden="true"></canvas>
-<script src="album.js?v=3"></script>
+<script src="album.js?v=10"></script>
 </body>
 </html>
