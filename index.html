@@ -5,59 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noimageindex">
 <meta name="theme-color" content="#1b1a19">
-<title>Generace v obrazech</title>
+<title>Co se do knihy nevešlo</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4cf3a' d='M16 29S2 20 2 11a7 7 0 0 1 14-3 7 7 0 0 1 14 3c0 9-14 18-14 18z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="styl.css?v=2">
 </head>
 <body class="zavreno">
 
-<!-- ===== OBÁLKA ALBA ===== -->
 <div id="obalka">
   <div class="desky">
-    <h1 class="vystrizky" aria-label="Generace v obrazech"></h1>
-    <p class="proKoho">Album pro babičku a dědu</p>
-    <button id="otevrit" class="tl">Otevřít album</button>
+    <h1 class="vystrizky" aria-label="Co se do knihy nevešlo"></h1>
+    <p class="proKoho">Přídavek k fotoknize pro babičku a dědu</p>
+    <button id="otevrit" class="tl">Otevřít</button>
   </div>
 </div>
 
 <main>
-
-<!-- ===== 1. ČÍSLA ===== -->
-<section id="cisla" class="kap cerna">
-  <div class="obsah cisla">
-    <div class="velke"><b>21</b><span>let</span></div>
-    <ul id="pocitadla">
-      <li><b data-n="252">252</b> měsíců</li>
-      <li><b data-n="7670">7 670</b> dní</li>
-      <li><b data-n="184080">184 080</b> hodin</li>
-      <li><b data-n="11044800">11 044 800</b> minut</li>
-      <li><b data-n="662688000">662 688 000</b> sekund</li>
-    </ul>
-    <p class="uvod">Tak dlouho už jste babička a děda. A pořád to běží.</p>
-  </div>
-</section>
-
-<!-- ===== 2. VY + MY ===== -->
-<section id="my" class="kap kraft">
+<section id="uvod" class="kap cerna">
   <div class="obsah">
-    <h2>Rodinná matematika</h2>
-    <div class="soucet" id="soucet">
-      <figure class="pol a"><img src="nahled/m01.webp" alt="Babička a děda" width="465" height="620"><figcaption>Vy</figcaption></figure>
-      <button id="plus" class="plus" aria-label="Sečíst vás a nás">+</button>
-      <figure class="pol b"><img src="nahled/m02.webp" alt="Dvě malá vnoučata s hračkami na koberci" width="620" height="459"><figcaption>My</figcaption></figure>
-      <figure class="pol c"><img src="foto/r11.webp" alt="Babička, děda a dvě vnoučata před červenou lodí" width="1200" height="900"><figcaption>Všichni</figcaption></figure>
+    <h2>Knihu už znáte. Tohle v ní není.</h2>
+    <p class="uvod">Papír umí hodně, ale nemluví, nezvoní a nedá se s ním jezdit na motorce. Proto jsme k fotoknize přidali ještě tohle.</p>
+    <div class="cesty">
+      <a class="c1" href="#kino"><b>Kino</b>Dva vzkazy pro vás</a>
+      <a class="c2" href="#uvas"><b>Zvuky</b>Pokoj, který hraje</a>
+      <a class="c3" href="#dia"><b>Promítání</b>35 fotek, které v knize nejsou</a>
+      <a class="c4" href="#hry"><b>Herna</b>Motorka, disc golf a další</a>
     </div>
-    <p class="rada" id="soucetRada" aria-live="polite">Klepněte na plus.</p>
   </div>
 </section>
 
-<!-- ===== 3. KDYŽ JSME BYLI U VÁS ===== -->
+<section id="kino" class="kap sal">
+  <div class="obsah kino">
+    <h2>Rodinné kino</h2>
+    <p class="uvod">Dva vzkazy od vaší vnučky. Vyberte si vstupenku a zesilte zvuk.</p>
+    <div class="listky">
+      <button class="vstupenka" data-v="babicka"><small>Vstupenka</small>Pro babičku</button>
+      <button class="vstupenka" data-v="deda"><small>Vstupenka</small>Pro dědu</button>
+    </div>
+    <div class="jeviste" id="jeviste">
+      <video id="film" playsinline preload="none" controls></video>
+      <div class="opona l"></div><div class="opona p"></div>
+      <div class="sval"></div>
+      <p class="tabule" id="tabule">Začínáme, jakmile vyberete vstupenku</p>
+    </div>
+  </div>
+</section>
+
 <section id="uvas" class="kap vecer">
   <div class="obsah uvas">
     <div class="vedle">
-      <h2>Když jsme byli u vás</h2>
-      <div class="listek" id="listek" aria-live="polite"><p>Podívejte se z okna i na stůl a klepejte na věci. Schovává se tu devět vzpomínek.</p></div>
-      <p class="rada" id="nalez">Nalezeno 0 z 9</p>
+      <h2>Jak to u vás znělo</h2>
+      <div class="listek" id="listek" aria-live="polite"><p>Klepejte na věci v pokoji i za oknem. Devět z nich vydává zvuk.</p></div>
+      <p class="rada" id="nalez">Rozezněli jste 0 z 9</p>
     </div>
     <div class="scena" id="scena"><svg viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Pokoj u babičky a dědy s výhledem z okna">
 <defs>
@@ -148,36 +146,52 @@
   <g class="disk"><ellipse cx="346" cy="546" rx="42" ry="17" fill="#d9641f"/><ellipse cx="346" cy="541" rx="42" ry="16" fill="#f58a34"/><ellipse cx="346" cy="540" rx="29" ry="10" fill="none" stroke="#ffd0a3" stroke-width="3"/><path d="M340 536l6-5 6 5-2 7h-8z" fill="#fff"/></g>
   <circle class="puls" cx="346" cy="541" r="9"/>
 </g>
-</svg>
-</div>
+</svg></div>
   </div>
 </section>
 
-<!-- ===== 4. VÝLETY ===== -->
-<section id="vylety" class="kap cerna">
-  <div class="obsah">
-    <h2>Čas na výletech</h2>
-    <p class="uvod">Kutná Hora, Moravský kras, Bulharsko, Řecko… Díky vám jsme toho viděli opravdu hodně.</p>
-    <div class="zalozky" role="tablist">
-      <button role="tab" data-m="r" aria-selected="true">Řecko 2015</button>
-      <button role="tab" data-m="b" aria-selected="false">Bulharsko 2018</button>
-      <button role="tab" data-m="v" aria-selected="false">Výlety doma</button>
+<section id="dia" class="kap tma">
+  <div class="obsah dia">
+    <h2>Promítání</h2>
+    <p class="uvod">Zhasněte. Tyhle fotky v knize nenajdete.</p>
+    <div class="zalozky">
+      <button data-m="r" aria-pressed="true">Řecko 2015</button>
+      <button data-m="b" aria-pressed="false">Bulharsko 2018</button>
     </div>
-    <p class="misto" id="misto"></p>
-  </div>
-  <ul class="snura" id="snura" tabindex="0" aria-label="Fotky na šňůře"></ul>
-  <div class="obsah posun">
-    <button class="tl druhe" id="zpet">Předchozí</button>
-    <button class="tl druhe" id="dalsi">Další fotky</button>
+    <button class="platno" id="platno" aria-label="Zvětšit fotku"><img id="diaI" alt=""></button>
+    <p class="popis" id="diaT" aria-live="polite"></p>
+    <div class="kuzel" aria-hidden="true"></div>
+    <svg class="promitacka" viewBox="0 0 320 150" aria-hidden="true">
+      <rect x="40" y="70" width="240" height="66" rx="10" fill="#56505a"/><rect x="40" y="112" width="240" height="24" rx="8" fill="#3c3740"/>
+      <rect x="60" y="134" width="26" height="12" rx="3" fill="#24212a"/><rect x="234" y="134" width="26" height="12" rx="3" fill="#24212a"/>
+      <ellipse cx="160" cy="58" rx="112" ry="40" fill="#24212a"/><g id="zasobnik"></g><ellipse cx="160" cy="54" rx="46" ry="16" fill="#56505a"/><ellipse cx="160" cy="52" rx="13" ry="5" fill="#24212a"/>
+      <rect x="132" y="96" width="56" height="32" rx="6" fill="#17151a"/><ellipse cx="160" cy="112" rx="19" ry="13" fill="#ffe9a8"/><ellipse cx="160" cy="112" rx="10" ry="7" fill="#fff"/>
+      <circle cx="256" cy="98" r="6" fill="#c8321f"/>
+    </svg>
+    <div class="ovladac"><button class="tl druhe" id="diaZ">Zpět</button><button class="tl" id="diaD">Další</button><button class="tl druhe" id="diaS" aria-pressed="false">Pustit samo</button></div>
+    <p class="cislo" id="diaC"></p>
   </div>
 </section>
 
-<!-- ===== 5. STOPY ===== -->
+<section id="cas" class="kap modra">
+  <div class="obsah casS">
+    <div><h2>Posuňte čas</h2>
+    <p class="uvod">Vlevo Řecko 2015, vpravo Bulharsko 2018. Tři roky a pořádný kus výšky.</p></div>
+    <div class="cas" id="casP" style="--x:50%">
+      <img src="foto/cas18.webp" alt="2018: dvě vnoučata u bílého majáku" width="1050" height="1400" loading="lazy">
+      <img class="driv" src="foto/cas15.webp" alt="2015: táž vnoučata ve dveřích obrostlých zelení" width="1050" height="1400" loading="lazy">
+      <span class="rok l">2015</span><span class="rok p">2018</span>
+      <div class="jezdec" aria-hidden="true"><i>◀ ▶</i></div>
+      <input type="range" min="0" max="100" value="50" step="1" id="casR" aria-label="Posun mezi roky 2015 a 2018">
+    </div>
+  </div>
+</section>
+
 <section id="stopy" class="kap pisek">
   <div class="obsah stopy">
     <h2>Co je pod pískem?</h2>
     <div class="plaz" id="plaz">
-      <img src="foto/r19.webp" alt="Stopy v písku, nad nimi písmena N H B D a přicházející vlna" width="1500" height="1125">
+      <img src="foto/stopy.webp" alt="Stopy v písku, nad nimi písmena N H B D a přicházející vlna" width="1500" height="1125">
       <canvas id="pisekC" aria-hidden="true"></canvas>
     </div>
     <p class="rada" id="pisekRada" aria-live="polite">Stírejte písek prstem.</p>
@@ -185,40 +199,23 @@
   </div>
 </section>
 
-<!-- ===== 6. KINO ===== -->
-<section id="kino" class="kap sal">
-  <div class="obsah kino">
-    <h2>Rodinné kino</h2>
-    <p class="uvod">Dnes na programu: dva vzkazy od vaší vnučky. Vyberte si vstupenku a zesilte zvuk.</p>
-    <div class="listky">
-      <button class="vstupenka" data-v="babicka"><small>Vstupenka</small>Pro babičku</button>
-      <button class="vstupenka" data-v="deda"><small>Vstupenka</small>Pro dědu</button>
-    </div>
-    <div class="jeviste" id="jeviste">
-      <video id="film" playsinline preload="none" controls></video>
-      <div class="opona l"></div><div class="opona p"></div>
-      <div class="sval"></div>
-      <p class="tabule" id="tabule">Začínáme, jakmile vyberete vstupenku</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 7. HRY ===== -->
-<section id="hry" class="kap modra">
+<section id="hry" class="kap kraft">
   <div class="obsah">
     <h2>Herna</h2>
-    <p class="uvod">Deskovky jsme hráli u vás. Tyhle jsou zase pro vás.</p>
+    <p class="uvod">Babička háže, děda jezdí. Zbytek je na vás.</p>
     <div class="hry">
-      <button data-h="puzzle"><b>Puzzle</b>Složte fotku z přístavu</button>
+      <button data-h="motorka"><b>Děda na motorce</b>Sbírejte buchty, přeskakujte díry</button>
+      <button data-h="disc"><b>Disc golf s babičkou</b>Pět košů, co nejmíň hodů</button>
+      <button data-h="zvuky"><b>Co to bylo?</b>Poznejte věc podle zvuku</button>
+      <button data-h="puzzle"><b>Puzzle</b>9, 16 nebo 25 dílků</button>
       <button data-h="pexeso"><b>Pexeso</b>Najděte šest dvojic</button>
-      <button data-h="osmi"><b>Osmisměrka</b>Deset slov, která znáte</button>
+      <button data-h="osmi"><b>Osmisměrka</b>Pokaždé jiná, deset slov</button>
       <button data-h="kviz"><b>Kvíz</b>Jak dobře znáte sami sebe?</button>
-      <button data-h="diktat"><b>Diktát pro dědu</b>Pět chyb v i a y</button>
+      <button data-h="diktat"><b>Diktát</b>Pět chyb v i a y pro dědu</button>
     </div>
   </div>
 </section>
 
-<!-- ===== 8. OČI ===== -->
 <section id="oci" class="kap cerna">
   <div class="obsah stred">
     <h2>Oči máme jen pro vás</h2>
@@ -227,30 +224,11 @@
   </div>
 </section>
 
-<!-- ===== 9. DOPIS ===== -->
-<section id="dopis" class="kap kraft">
+<section id="konec" class="kap ohen">
+  <canvas id="ohen" aria-label="Noční obloha, klepnutím odpálíte ohňostroj"></canvas>
   <div class="obsah stred">
-    <h2>Máte tu dopis</h2>
-    <button class="obalkaD" id="obalkaD" aria-expanded="false" aria-controls="papir">
-      <span class="chlopen"></span><span class="telo">Babičce a dědovi</span><span class="pecet">♥</span>
-    </button>
-    <p class="rada" id="dopisRada">Klepněte na obálku.</p>
-    <div class="papirObal" id="papir"><div><article class="papir">
-      <p>Děkujeme, že jste na nás byli někdy přísní. Tehdy jsme to nechápali a občas nás to štvalo. Dneska už víme, že jste nám tím chtěli dát to nejlepší.</p>
-      <p>Děkujeme za pohádky před spaním, za výlety, na které bychom sami nikdy nejeli, za moře v Bulharsku i v Řecku a za Patince na Slovensku.</p>
-      <p>Hodně z toho, jací jsme, máme od vás.</p>
-    </article></div></div>
-  </div>
-</section>
-
-<!-- ===== 10. SRDCE ===== -->
-<section id="srdce" class="kap cerna">
-  <div class="obsah stred">
-    <div class="srdceF" id="srdceF"></div>
-    <h2 class="radi">Máme vás rádi</h2>
-    <p class="uvod">Babička by spasila celý svět. Děda miluje sladké a opraví každé moc tvrdé měkké i.</p>
-    <p class="uvod">Od Primorska přes Patince až po Zakynthos. Nejhezčí prázdniny jsme zažili s vámi.</p>
-    <button class="tl" id="srdicka">Vypustit srdíčka</button>
+    <h2>Děkujeme, že vás máme</h2>
+    <p class="uvod">A teď ještě jeden Silvestr. Klepněte na oblohu.</p>
   </div>
 </section>
 </main>
@@ -259,9 +237,9 @@
 
 <dialog id="menu" class="menu">
   <nav>
-    <a href="#cisla">21 let</a><a href="#my">Rodinná matematika</a><a href="#uvas">Když jsme byli u vás</a>
-    <a href="#vylety">Výlety</a><a href="#stopy">Pod pískem</a><a href="#kino">Rodinné kino</a>
-    <a href="#hry">Herna</a><a href="#oci">Oči</a><a href="#dopis">Dopis</a><a href="#srdce">Máme vás rádi</a>
+    <a href="#uvod">Začátek</a><a href="#kino">Rodinné kino</a><a href="#uvas">Jak to u vás znělo</a>
+    <a href="#dia">Promítání</a><a href="#cas">Posuňte čas</a><a href="#stopy">Pod pískem</a>
+    <a href="#hry">Herna</a><a href="#oci">Oči</a><a href="#konec">Ohňostroj</a>
   </nav>
   <button id="zvuk" class="tl druhe" aria-pressed="true">Zvuky: zapnuté</button>
   <button class="tl" data-zavri>Zavřít</button>
@@ -280,6 +258,6 @@
 </dialog>
 
 <canvas id="fx" aria-hidden="true"></canvas>
-<script src="album.js"></script>
+<script src="album.js?v=2"></script>
 </body>
 </html>
